@@ -53,6 +53,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body
         className={`${geistSans.variable} ${geistMono.variable} ${gentona.variable} antialiased`}
+        suppressHydrationWarning
       >
         <NextTamaguiProvider>{children}</NextTamaguiProvider>
       </body>
